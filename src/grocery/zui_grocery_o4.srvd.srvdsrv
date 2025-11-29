@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition for ZC_GROCERY'
+define service ZUI_GROCERY_O4 {
+  expose ZC_GROCERY;
+}

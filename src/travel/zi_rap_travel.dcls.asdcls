@@ -1,0 +1,15 @@
+@EndUserText.label: 'Access control for ZI_RAP_Travel'
+@MappingRole: true
+define role ZI_RAP_TRAVEL {
+    grant
+        select
+            on
+                ZI_RAP_TRAVEL
+                   where
+                       ( TravelStatus )                       
+                       = aspect pfcg_auth ( ZOSTAT, ZOSTAT,  actvt = '03') 
+                        
+                        ; 
+//true ;
+                        
+}

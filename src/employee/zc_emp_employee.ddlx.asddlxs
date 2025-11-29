@@ -1,0 +1,42 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Employee', typeNamePlural: 'Employees'}
+@Search.searchable: true               
+
+annotate entity ZC_EMP_EMPLOYEE
+    with 
+{
+    @UI.lineItem: [{ position: 10, label: 'Employee ID' }]
+    @Search.defaultSearchElement: true
+    
+    Emplid;
+    @UI.lineItem: [{ position: 20, label: 'First Name' }]
+    Fname;
+    @UI.lineItem: [{ position: 30, label: 'Last Name' }]
+    Lname;
+    @UI.lineItem: [{ position: 40, label: 'Gender' }]
+    Gender;
+    @UI.lineItem: [{ position: 50, label: 'Designation' }]
+    Designation;
+    @UI.lineItem: [{ position: 60, label: 'Full Name' }]
+    Fullname;
+    @UI.lineItem: [{ position: 70, label: 'Phone Number' }]
+    PhoneNum;
+    @UI.lineItem: [{ position: 80, label: 'Alt Phone Number' }]
+    AltPhoneNum;
+    @UI.lineItem: [{ position: 90, label: 'Email ID' }]
+    EmailId;
+    @UI.lineItem: [{ position: 100, label: 'Alt Email ID' }]
+    AltEmailId;
+    @UI.lineItem: [{ position: 110, label: 'Street' }]
+    Street;
+    @UI.lineItem: [{ position: 120, label: 'City' }]
+    City;
+    @UI.lineItem: [{ position: 130, label: 'Country' }]
+    Country;
+//    CountryName;
+//    CountryLogoUrl;
+//    CountryWebUrl;
+//    /* Associations */
+//    _project;
+    
+}

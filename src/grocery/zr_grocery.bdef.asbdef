@@ -1,0 +1,57 @@
+managed implementation in class ZBP_GROCERY unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZR_GROCERY
+persistent table zgrocery
+draft table ZGROCERY_D
+etag master Locallastchanged
+lock master total etag Lastchangedat
+authorization master( global )
+
+{
+
+  create;
+  update;
+  delete;
+   field ( readonly )
+   ID,
+   Createdby,
+   Lastchangedat,
+   Lastchangedby,
+   Locallastchanged;
+
+  field ( numbering : managed )
+   ID;
+
+
+action checkExpiration result [1] $self;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+
+  mapping for ZGROCERY
+  {
+    ID = id;
+    Product = product;
+    Category = category;
+    Brand = brand;
+    Price = price;
+    Currency = currency;
+    Quantity = quantity;
+    Purchasedate = purchasedate;
+    Expirationdate = expirationdate;
+    Expired = expired;
+    Rating = rating;
+    Note = note;
+    Createdby = createdby;
+    Createdat = createdat;
+    Lastchangedby = lastchangedby;
+    Lastchangedat = lastchangedat;
+    Locallastchanged = locallastchanged;
+  }
+}

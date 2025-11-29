@@ -1,0 +1,6 @@
+@EndUserText.label: 'Serv Definition for Employee'
+define service ZUI_EMP_EMPLOYEE {
+  expose ZC_EMP_EMPLOYEE;
+  expose ZC_EMP_PROJECT;
+  expose ZC_EMP_SKILL;
+}

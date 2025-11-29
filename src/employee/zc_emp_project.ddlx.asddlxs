@@ -1,0 +1,16 @@
+@Metadata.layer: #CORE
+annotate entity ZC_EMP_PROJECT
+    with 
+{
+    @UI.lineItem: [{ position: 10 }]
+    Emplid;
+//    Projid;
+//    ProjectName;
+//    ProjectType;
+//    IsCurrent;
+//    Duration;
+//    /* Associations */
+//    _Employee;
+//    _Skill;
+    
+}

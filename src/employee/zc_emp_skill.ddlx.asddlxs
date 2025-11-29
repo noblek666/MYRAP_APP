@@ -1,0 +1,15 @@
+@Metadata.layer: #CORE
+annotate entity ZC_EMP_SKILL
+    with 
+{
+   @UI.lineItem: [{ position: 10 }]
+   Emplid;
+//   Projid;
+//   Skillid;
+//   SkillLevel;
+//   IsPrimary;
+//   IsCertified;
+//   /* Associations */
+//   _Project;
+    
+}
